@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Grand Somsa — Uzbek cafe</title>
-<meta name="claude:search" content="A one-page website for Grand Somsa, a small Uzbek cafe in the UAE, in English and Arabic with a language switch. Opens on a full-screen photo of the Dubai skyline at sunset with the title, then a menu of manti, pelmeni, fechay, somsa and non bread with prices in dirhams, a photo gallery of the cafe interior, opening hours, contact and map details, and a closing section of plov, soup and other dishes ordered by phone for family gatherings. Clean modern restaurant landing page in white with black type and a muted gold accent.">
+<meta name="claude:search" content="A one-page website for Grand Somsa, a small Uzbek cafe in Ajman, UAE, in English and Arabic with a language switch. Opens on a full-screen photo of a mosque silhouetted at sunrise over Ajman with the title, then a menu of manti, pelmeni, fechay, somsa and non bread with prices in dirhams, a photo gallery of the cafe interior, opening hours, contact and map details, and a closing section of plov, soup and other dishes ordered by phone for family gatherings. Clean modern restaurant landing page in white with black type and a muted gold accent.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -72,17 +72,18 @@ nav.solid .call{background:var(--ink);color:#fff;border-color:var(--ink)}
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scale(1.04);animation:zoom 18s ease-out forwards}
 @keyframes zoom{to{transform:scale(1)}}
 .hero .shade{position:absolute;inset:0;background:linear-gradient(to top,#000000d9 0%,#00000080 28%,#0000 50%,#0000 82%,#00000059 100%)}
-@media(max-aspect-ratio:1/1){.hero img{object-position:4% 60%}}
+@media(max-aspect-ratio:1/1){.hero img{object-position:17% 60%}header.hero .wrap{padding-bottom:40px}}
 .hero .wrap{position:relative;width:100%;padding-bottom:clamp(56px,10vh,110px)}
 .hero h1{font-size:clamp(40px,5.4vw,80px);font-weight:400;max-width:13em;letter-spacing:-.03em;line-height:1.02;text-shadow:0 2px 24px #0006}
 [lang=ar] .hero h1{font-size:clamp(38px,5vw,74px);font-weight:300;letter-spacing:0;line-height:1.2}
 .hero h1 em{font-style:normal;color:#f0cf8e}
+@media(min-aspect-ratio:1/1){[dir=ltr] .hero h1{margin-inline-start:auto;text-align:right;max-width:10em}}
 </style>
 <header class="hero" id="top">
-  <img src="img/dubai-hero.jpg" srcset="img/dubai-hero-1600.jpg 1600w, img/dubai-hero.jpg 2880w" sizes="100vw" fetchpriority="high" alt="Dubai skyline at sunset with the Burj Khalifa and the Dubai Frame">
+  <img src="img/ajman-hero.jpg" srcset="img/ajman-hero-1500.jpg 1500w, img/ajman-hero.jpg 2400w" sizes="100vw" fetchpriority="high" alt="Sunrise over Ajman with a mosque and minaret silhouetted above the sea">
   <div class="shade"></div>
   <div class="wrap">
-    <h1 data-k="h1">A taste of <em>Uzbekistan</em> under the Dubai skyline</h1>
+    <h1 data-k="h1">A taste of <em>Uzbekistan</em> in the heart of Ajman</h1>
   </div>
 </header>
 
@@ -194,7 +195,7 @@ bdi{unicode-bidi:isolate;direction:ltr}
   <div class="wrap vgrid">
     <div>
       <h2 data-k="visitH">Visit us</h2>
-      <div class="row"><span data-k="placeL">Location</span><div><span data-k="placeN">Grand Somsa Cafeteria, UAE</span><br><a href="https://www.google.com/maps?q=25.393775939941406,55.46726989746094&z=17&hl=en" data-k="openMap">Open in Google Maps ↗</a></div></div>
+      <div class="row"><span data-k="placeL">Location</span><div><span data-k="placeN">Grand Somsa Cafeteria, Ajman, UAE</span><br><a href="https://www.google.com/maps?q=25.393775939941406,55.46726989746094&z=17&hl=en" data-k="openMap">Open in Google Maps ↗</a></div></div>
       <div class="row"><span data-k="hrsL">Opening hours</span><span data-k="hrs" style="color:inherit;font-size:inherit;font-weight:500;padding:0">2:00 PM – 2:00 AM</span></div>
       <div class="row"><span data-k="land">Telephone</span><a class="ico" href="tel:+97165694503"><svg class="tel"><use href="#i-tel"/></svg><bdi>06 569 4503</bdi></a></div>
       <div class="row"><span data-k="mob">WhatsApp</span><a class="ico" href="https://wa.me/971507729626"><svg class="wa"><use href="#i-wa"/></svg><bdi>050 772 9626</bdi></a></div>
@@ -260,7 +261,7 @@ footer .credit:hover{text-decoration:underline}
     <span data-k="foot1"><b>Grand <i>Somsa</i></b> · Uzbek cafe &amp; bakery</span>
     <span data-k="foot2">Open 2 PM – 2 AM · Xush kelibsiz — welcome</span>
     <span class="fsoc"><a href="https://wa.me/971507729626" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a><a href="https://www.instagram.com/_grand_somsa?dmpr=MWFqMzNoeDcwN2NxZg==" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="tel:+97165694503" aria-label="Call"><svg><use href="#i-tel"/></svg></a></span>
-    <a class="credit" href="https://unsplash.com/photos/skyline-city-panorama-EX-DhiCkjyA">Skyline photo: Nathan John / Unsplash</a>
+    <a class="credit" href="https://unsplash.com/photos/the-sun-is-setting-over-a-city-skyline-TDitWhO-GG4">Ajman photo: DARKROOMLABS / Unsplash</a>
   </div>
 </footer>
 
@@ -268,7 +269,7 @@ footer .credit:hover{text-decoration:underline}
 {
 const AR={
   brand:"جراند <i>سمسة</i>",navMenu:"القائمة",navCafe:"المقهى",navVisit:"زورونا",call:"اتصل للطلب",
-  h1:"طعم <em>أوزبكستان</em> تحت سماء دبي",
+  h1:"طعم <em>أوزبكستان</em> في قلب عجمان",
   menuH:"القائمة",menuP:"تُحضَّر يدويًا في مطبخنا، تمامًا كما في البيوت الأوزبكية. الأسعار بالدرهم الإماراتي.",
   noteT:"اطلب مسبقًا — اتصل على <b><bdi>06 569 4503</bdi></b> أو واتساب <b><bdi>050 772 9626</bdi></b>",waBtn:"راسلنا على واتساب",telL:"اتصل",waL:"واتساب",
   cafeH:"تفضّلوا بالدخول",cafeP:"سوزاني مطرّز يدويًا على الجدران، وتشابان أوزبكي عند الباب، وخزف ملوّن من الوطن — ركن هادئ من أوزبكستان.",
@@ -276,7 +277,7 @@ const AR={
   f1:"<b>تناول في المقهى</b>طاولات رخامية وإضاءة دافئة وديكور أوزبكي.",
   f2:"<b>طلبات سفري</b>سمسة ساخنة ملفوفة وجاهزة للأخذ.",
   f3:"<b>مخبوز يوميًا</b>عجينة تُحضَّر باليد كل صباح.",
-  visitH:"زورونا",placeL:"الموقع",placeN:"كافتيريا جراند سمسة، الإمارات",openMap:"افتح في خرائط جوجل ↗",
+  visitH:"زورونا",placeL:"الموقع",placeN:"كافتيريا جراند سمسة، عجمان، الإمارات",openMap:"افتح في خرائط جوجل ↗",
   mob:"واتساب",land:"الهاتف",insta:"إنستغرام",
   placeShort:"جراند سمسة",mapAlt:"افتح الخريطة في خرائط جوجل ↗",dir:"← احصل على الاتجاهات",
   feastH:"للعزائم والتجمعات العائلية",feastP:"أطباق كبيرة تُطهى حسب الطلب للحفلات واللقاءات العائلية والمناسبات الخاصة. ليست ضمن القائمة اليومية — اتصل بنا ونحضّرها لمائدتك.",
