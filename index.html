@@ -169,6 +169,9 @@ bdi{unicode-bidi:isolate;direction:ltr}
 .map .go small{color:var(--mute);display:block;font-size:13px}
 .map .go b{color:var(--gold);font-weight:500;white-space:nowrap}
 .map .go:hover{background:var(--soft)}
+.mapalt{flex:1;min-height:380px;display:flex;align-items:flex-end;justify-content:center;padding:28px;text-decoration:none;background:linear-gradient(#0000 40%,#000a),url(img/front1.jpg) center 30%/cover}
+.mapalt[hidden]{display:none}
+.mapalt span{background:#fff;color:var(--ink);font-weight:500;padding:12px 20px;border-radius:999px;box-shadow:0 8px 24px #0004}
 </style>
 <section id="visit">
   <div class="wrap vgrid">
@@ -181,7 +184,8 @@ bdi{unicode-bidi:isolate;direction:ltr}
       <div class="row"><span data-k="insta">Instagram</span><a href="https://www.instagram.com/_grand_somsa?dmpr=MWFqMzNoeDcwN2NxZg=="><bdi>@_grand_somsa</bdi></a></div>
     </div>
     <div class="map">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3604.329588534727!2d55.464694975388404!3d25.393775877584474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDIzJzM3LjYiTiA1NcKwMjgnMDIuMiJF!5e0!3m2!1sen!2s!4v1797544488849!5m2!1sen!2s" title="Grand Somsa location on Google Maps" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <iframe data-src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3604.329588534727!2d55.464694975388404!3d25.393775877584474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDIzJzM3LjYiTiA1NcKwMjgnMDIuMiJF!5e0!3m2!1sen!2s!4v1797544488849!5m2!1sen!2s" title="Grand Somsa location on Google Maps" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="mapalt" href="https://www.google.com/maps?q=25.393775939941406,55.46726989746094&z=17&hl=en" hidden><span data-k="mapAlt">Open the map in Google Maps ↗</span></a>
       <a class="go" href="https://www.google.com/maps?q=25.393775939941406,55.46726989746094&z=17&hl=en"><span><small><bdi>25.3938° N, 55.4673° E</bdi></small><span data-k="placeShort">Grand Somsa</span></span><b data-k="dir">Get directions →</b></a>
     </div>
   </div>
@@ -247,7 +251,7 @@ const AR={
   f3:"<b>مخبوز يوميًا</b>عجينة تُحضَّر باليد كل صباح.",
   visitH:"زورونا",placeL:"الموقع",placeN:"كافتيريا جراند سمسة، الإمارات",openMap:"افتح في خرائط جوجل ↗",
   mob:"واتساب",land:"الهاتف",insta:"إنستغرام",
-  placeShort:"جراند سمسة",dir:"← احصل على الاتجاهات",
+  placeShort:"جراند سمسة",mapAlt:"افتح الخريطة في خرائط جوجل ↗",dir:"← احصل على الاتجاهات",
   feastH:"للعزائم والتجمعات العائلية",feastP:"أطباق كبيرة تُطهى حسب الطلب للحفلات واللقاءات العائلية والمناسبات الخاصة. ليست ضمن القائمة اليومية — اتصل بنا ونحضّرها لمائدتك.",
   cbH:"تخطّط لعزومة؟",cbP:"اطلب عبر الهاتف أو واتساب. أخبرنا بالأطباق وعدد الضيوف.",navFeast:"المناسبات",
   foot1:"<b>جراند <i>سمسة</i></b> · مقهى ومخبز أوزبكي",foot2:"مفتوح من 2 ظهرًا حتى 2 فجرًا · Xush kelibsiz — أهلًا وسهلًا",hrsL:"ساعات العمل",hrs:"من 2:00 ظهرًا حتى 2:00 فجرًا"
@@ -292,6 +296,9 @@ let start="en";
 try{start=localStorage.getItem("gs-lang")||((navigator.language||"").startsWith("ar")?"ar":"en")}catch(e){}
 setLang(start);
 btn.addEventListener("click",()=>setLang(document.documentElement.lang==="ar"?"en":"ar"));
+const fr=document.querySelector(".map iframe"),alt=document.querySelector(".mapalt");
+let framed=true;try{framed=window.self!==window.top}catch(e){}
+if(framed||/claude|anthropic/i.test(location.hostname)){fr.remove();alt.hidden=false}else{fr.src=fr.dataset.src}
 const nav=document.getElementById("nav");
 const onScroll=()=>nav.classList.toggle("solid",scrollY>40);
 addEventListener("scroll",onScroll,{passive:true});onScroll();
