@@ -163,12 +163,12 @@ bdi{unicode-bidi:isolate;direction:ltr}
 .row a{text-decoration:none;font-weight:500}
 .row a:hover{color:var(--gold)}
 @media(max-width:420px){.row{grid-template-columns:1fr;gap:2px}}
-.map{position:relative;border-radius:14px;overflow:hidden;min-height:380px;display:block;text-decoration:none;background:var(--soft);color:var(--ink)}
-.map svg{position:absolute;inset:0;width:100%;height:100%}
-.map .go{position:absolute;inset:auto 20px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-radius:12px;background:#fff;box-shadow:0 8px 30px #0000001a}
+.map{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.map iframe{display:block;width:100%;flex:1;min-height:380px;border:0;background:var(--soft)}
+.map .go{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line);transition:background .2s}
 .map .go small{color:var(--mute);display:block;font-size:13px}
 .map .go b{color:var(--gold);font-weight:500;white-space:nowrap}
-.map:hover .go{box-shadow:0 10px 36px #0000002e}
+.map .go:hover{background:var(--soft)}
 </style>
 <section id="visit">
   <div class="wrap vgrid">
@@ -180,18 +180,10 @@ bdi{unicode-bidi:isolate;direction:ltr}
       <div class="row"><span data-k="mob">WhatsApp</span><a href="https://wa.me/971507729626"><bdi>050 772 9626</bdi></a></div>
       <div class="row"><span data-k="insta">Instagram</span><a href="https://www.instagram.com/_grand_somsa?dmpr=MWFqMzNoeDcwN2NxZg=="><bdi>@_grand_somsa</bdi></a></div>
     </div>
-    <a class="map" href="https://www.google.com/maps?q=25.393775939941406,55.46726989746094&z=17&hl=en" aria-label="Open Grand Somsa location in Google Maps">
-      <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <rect width="600" height="440" fill="#f1eee9"/>
-        <g fill="#e6e1d9"><rect x="16" y="16" width="160" height="118" rx="6"/><rect x="204" y="16" width="170" height="118" rx="6"/><rect x="402" y="16" width="182" height="118" rx="6"/><rect x="16" y="166" width="160" height="104" rx="6"/><rect x="402" y="166" width="182" height="104" rx="6"/><rect x="16" y="302" width="160" height="122" rx="6"/><rect x="204" y="302" width="170" height="122" rx="6"/><rect x="402" y="302" width="182" height="122" rx="6"/></g>
-        <rect x="204" y="166" width="170" height="104" rx="6" fill="#dfe6d8"/>
-        <g stroke="#fff" stroke-width="18"><path d="M0 150h600M0 286h600M190 0v440M388 0v440"/></g>
-        <circle cx="290" cy="218" r="46" fill="#a7823f" opacity=".1"/>
-        <circle cx="290" cy="218" r="22" fill="#a7823f" opacity=".2"/>
-        <circle cx="290" cy="218" r="8" fill="#a7823f" stroke="#fff" stroke-width="3"/>
-      </svg>
-      <span class="go"><span><small><bdi>25.3938° N, 55.4673° E</bdi></small><span data-k="placeShort">Grand Somsa</span></span><b data-k="dir">Get directions →</b></span>
-    </a>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3604.329588534727!2d55.464694975388404!3d25.393775877584474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjXCsDIzJzM3LjYiTiA1NcKwMjgnMDIuMiJF!5e0!3m2!1sen!2s!4v1797544488849!5m2!1sen!2s" title="Grand Somsa location on Google Maps" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="go" href="https://www.google.com/maps?q=25.393775939941406,55.46726989746094&z=17&hl=en"><span><small><bdi>25.3938° N, 55.4673° E</bdi></small><span data-k="placeShort">Grand Somsa</span></span><b data-k="dir">Get directions →</b></a>
+    </div>
   </div>
 </section>
 
